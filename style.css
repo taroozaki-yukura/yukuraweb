@@ -61,9 +61,9 @@ figcaption a { text-decoration: underline; }
 .section-intro { margin-bottom: clamp(35px,4.5vw,64px); }
 .section-intro .lead { max-width: 39em; margin-top: 23px; }
 .service-list { border-top: 1px solid var(--ink); }
-.service-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.7fr); gap: clamp(28px,5vw,72px); align-items: baseline; padding-block: 35px; border-bottom: 1px solid var(--line); }
+.service-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2.65fr); gap: clamp(28px,5vw,90px); align-items: baseline; padding-block: 35px; border-bottom: 1px solid var(--line); }
 .service-row h3 { font-size: clamp(25px,2.7vw,37px); line-height: 1.45; letter-spacing: -.035em; }
-.service-row p { max-width: 38em; }
+.service-row p { max-width: 43em; }
 .practice { background: var(--soft); }
 .anchor-target { display: block; height: 0; scroll-margin-top: 92px; }
 .practice-examples { align-items: start; }
