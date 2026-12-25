@@ -53,11 +53,12 @@ figcaption a { text-decoration: underline; }
 .statement + .statement { margin-top: clamp(70px,9vw,132px); }
 .mission h3 { color: var(--brand); }
 .values { margin-top: clamp(70px,9vw,130px); padding-top: 39px; border-top: 1px solid var(--line); }
-.values-lead { font-size: clamp(19px,2.1vw,29px); font-weight: 600; letter-spacing: -.02em; }
-.value-list { list-style: none; padding: 0; margin-top: 33px; display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 22px; }
-.value-list li { display: flex; flex-direction: column; gap: 6px; }
-.value-list span { font-size: 18px; font-weight: 600; line-height: 1.5; }
-.value-list small { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.values-lead { font-size: clamp(29px,3.6vw,50px); line-height: 1.42; font-weight: 600; letter-spacing: -.035em; }
+.values-copy { margin-top: 24px; max-width: 38em; }
+.values-copy + .values-copy { margin-top: 18px; }
+.future { margin-top: clamp(56px,7vw,104px); padding-top: 36px; border-top: 1px solid var(--line); }
+.future-heading { font-size: clamp(27px, 3.4vw, 46px); line-height: 1.45; font-weight: 600; letter-spacing: -.035em; margin-bottom: 23px; }
+.future p { max-width: 38em; }
 .section-intro { margin-bottom: clamp(48px,6vw,84px); }
 .section-intro .lead { max-width: 39em; margin-top: 23px; }
 .service-list, .experience-list { border-top: 1px solid var(--ink); }
@@ -155,9 +156,9 @@ figcaption a { text-decoration: underline; }
   .statement h3 { margin: 12px 0 21px; }
   .statement + .statement { margin-top: 58px; }
   .values { gap: 19px; margin-top: 61px; padding-top: 27px; }
-  .value-list { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 25px 12px; margin-top: 25px; }
-  .value-list span { font-size: 17px; }
-  .value-list small { font-size: 11px; }
+  .values-copy { margin-top: 20px; }
+  .values-copy br { display: none; }
+  .future { margin-top: 55px; padding-top: 27px; }
   .section-intro { gap: 25px; margin-bottom: 38px; }
   .section-intro .lead { margin-top: 19px; }
   .service summary { grid-template-columns: minmax(0,1fr) 40px; gap: 14px; padding: 26px 0; min-height: 0; }
