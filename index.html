@@ -40,7 +40,9 @@
     details[open] summary::after { content:"−" }
     summary small { display:block; font-size:14px; font-weight:400; line-height:1.85; margin-top:4px }
     ul { padding:0 0 18px 1.4em; font-size:14px }
+    details p { font-size:14px; margin-bottom:4px }
     li { padding:3px 0 }
+    .company-table { margin-top:24px }
     dl div { display:grid; grid-template-columns:7em 1fr; margin-bottom:5px }
     footer { margin:88px 0 40px; font-size:12px }
     @media(max-width:640px){
@@ -75,41 +77,45 @@
     <section id="business" aria-labelledby="services">
       <h2 id="services">サービス</h2>
       <div>
-        <h3>人の可能性を信じ、<br>挑戦と成長が循環する社会へ。</h3>
-        <p>デザイン思考を軸に、人材育成、組織開発、新規事業開発を支援します。</p>
-        <p>企業・学校・教育機関それぞれの課題に合わせて、学びと共創の場を、ひとつずつデザインします。</p>
+        <p>デザイン思考を軸に、企業や学校の課題に合わせて、学びと共創の場をひとつずつデザインします。</p>
         <div class="service-list">
           <details>
-            <summary><span>人材育成<small>社員や教職員が、自分で課題を見つけ、解決策を試す力を育てます。</small></span></summary>
-            <ul><li>階層別研修・教職員研修</li><li>公開講座</li><li>長期人材育成プログラム</li></ul>
+            <summary><span>人材育成<small>研修から職場や教室での実践、振り返りまで支えます。</small></span></summary>
+            <p>企画例</p>
+            <ul><li>階層別研修｜新任管理職が半日で面談を練習し、実践後に部下の反応の変化を講師と振り返る。</li><li>教職員研修（90分）｜発言の少ない生徒も答えやすい問いをつくる。</li><li>公開講座｜身近な困りごとを聞き取り、解決策を紙で試す。<br><a href="mailto:contact@yukura.co.jp?subject=%E5%85%AC%E9%96%8B%E8%AC%9B%E5%BA%A7%E3%81%AE%E5%80%8B%E4%BA%BA%E5%8F%82%E5%8A%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&amp;body=%E5%85%AC%E9%96%8B%E8%AC%9B%E5%BA%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%81%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AE%E5%80%8B%E4%BA%BA%E5%8F%82%E5%8A%A0%E3%81%8C%E5%8F%AF%E8%83%BD%E3%81%AA%E5%9B%9E%E3%81%A8%E3%80%81%E6%97%A5%E7%A8%8B%E3%83%BB%E5%8F%82%E5%8A%A0%E8%B2%BB%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82">初心者の個人参加・日程・料金を問い合わせる</a></li></ul>
           </details>
           <details>
-            <summary><span>組織開発<small>チームや部門間の対話を通じて、共通の目標と次の一歩を決めます。</small></span></summary>
-            <ul><li>チームビルディング</li><li>組織開発ワークショップ</li><li>オフサイト・合宿</li></ul>
+            <summary><span>組織開発<small>合宿やワークショップを企画・進行し、チームで目標と役割を決めます。</small></span></summary>
+            <p>企画例</p>
+            <ul><li>全社でのチームビルディング｜互いの強みをもとに役割を見直す。</li><li>部門合同合宿（半日）｜営業と開発で顧客の声を共有する手順と担当を決める。</li><li>実践の振り返り｜合宿後も対話を進行し、改善点を絞る。</li></ul>
           </details>
           <details>
-            <summary><span>新規事業開発<small>顧客の声をもとに試作品をつくり、事業の可能性を確かめます。</small></span></summary>
-            <ul><li>アイデア創出・ファシリテーション</li><li>顧客理解・仮説検証</li><li>事業開発伴走支援</li></ul>
+            <summary><span>新規事業開発<small>顧客への聞き取りから、試作・検証の計画まで一緒に考えます。</small></span></summary>
+            <p>企画例</p>
+            <ul><li>顧客インタビュー｜対象者と質問を決める。</li><li>メーカーの新商品開発｜開発チームが自社技術の新用途を考え、簡易模型を顧客に試してもらう。</li><li>大学の起業講座（全3回）｜学生が身近な人に話を聞き、紙の試作品をその人に試してもらい、改善する。</li></ul>
           </details>
         </div>
       </div>
     </section>
     <section id="company" aria-labelledby="profile">
       <h2 id="profile">会社概要</h2>
-      <dl class="company-table">
+      <div>
+        <h3>代表取締役　尾崎 太朗</h3>
+        <p>デザイン思考コーチ。大手建設会社の年間研修を設計し、現場での実践を支援。学校では教職員とともに、子どもの視点で学びの場を見直してきました。</p>
+        <dl class="company-table">
           <div><dt>会社名</dt><dd>株式会社YUKURA</dd></div>
           <div><dt>英文名</dt><dd>YUKURA Inc.</dd></div>
           <div><dt>設立</dt><dd>2026年10月23日</dd></div>
-          <div><dt>代表取締役</dt><dd>尾崎 太朗</dd></div>
           <div><dt>所在地</dt><dd>東京都港区北青山</dd></div>
           <div><dt>資本金</dt><dd>100万円</dd></div>
           <div><dt>事業内容</dt><dd>教育・共創事業</dd></div>
         </dl>
+      </div>
     </section>
     <section id="contact" aria-labelledby="mail">
       <h2 id="mail">お問い合わせ</h2>
       <div>
-        <p>研修や合宿、新規事業について、いまお困りのことをお聞かせください。</p>
+        <p>テーマだけでもご相談ください。内容・役割分担・費用をご提案します。</p>
         <p><a href="mailto:contact@yukura.co.jp">contact@yukura.co.jp</a></p>
       </div>
     </section>
