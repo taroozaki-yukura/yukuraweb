@@ -61,7 +61,8 @@
     li { padding:3px 0 }
     #contact p + p { margin-top:var(--gap) }
     dl div { display:grid; grid-template-columns:7em 1fr; margin-bottom:5px }
-    footer { margin:88px 0 40px; font-size:12px }
+    .tagline { margin-top:clamp(60px,7vw,80px); text-align:center; font:300 13px/2 Jost,"Helvetica Neue",Arial,sans-serif; letter-spacing:.07em }
+    footer { margin:clamp(48px,6vw,64px) 0 40px; font-size:12px }
     .menu-toggle { display:none }
     @media(max-width:640px){
       body { width:86%; font-size:14px }
@@ -189,6 +190,7 @@
       </div>
     </section>
   </main>
+  <p class="tagline" lang="en">A company for creative adventures.</p>
   <footer>© YUKURA Inc.<a href="#top">ページ上部へ</a></footer>
 </body>
 </html>
