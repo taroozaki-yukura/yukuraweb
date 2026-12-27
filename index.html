@@ -35,26 +35,31 @@
     nav { display:flex; flex-wrap:wrap; gap:0 clamp(16px,3vw,32px) }
     nav a { font-family:Jost,"Helvetica Neue",Arial,sans-serif; font-weight:300; letter-spacing:.055em; text-decoration:none; padding:9px 0 }
     nav a:hover { text-decoration:underline }
-    section { display:grid; grid-template-columns:25% 1fr; margin-top:clamp(64px,8vw,96px); scroll-margin-top:12px }
+    main { --gap:clamp(20px,2vw,24px) }
+    section { display:grid; grid-template-columns:25% 1fr; margin-top:calc(4 * var(--gap)); scroll-margin-top:var(--gap) }
+    #philosophy { margin-top:clamp(64px,8vw,96px) }
     h2 { font-size:14px; font-weight:500; letter-spacing:.09em }
     h3,summary { font-weight:500; font-size:16px }
-    h3 { margin-bottom:18px }
+    h3 { margin-bottom:var(--gap) }
+    p + h3 { margin-top:calc(2 * var(--gap)) }
     .message { text-wrap:balance }
     .message span { display:block; font-size:14px; font-weight:400; margin-bottom:12px }
+    .phrase { display:inline-block; max-width:100% }
     p+p { margin-top:1em }
     @media (min-width:641px) { main p { line-height:2.1 } }
-    .service-list { margin-top:14px }
+    .service-list { margin-top:var(--gap) }
     details { border-bottom:1px solid rgb(0 9 27 / 15%) }
-    summary { cursor:pointer; list-style:none; padding:18px 0; gap:1em }
+    summary { cursor:pointer; list-style:none; padding:var(--gap) 0; gap:1em; align-items:flex-start }
+    details[open] summary { padding-bottom:12px }
     summary::-webkit-details-marker { display:none }
     summary::after { content:"＋"; font-weight:400 }
     details[open] summary::after { content:"−" }
-    summary small { display:block; font-size:14px; font-weight:400; line-height:1.85; margin-top:4px }
-    ul { padding:0 0 2px 1.4em; font-size:14px }
+    summary small { display:block; font-size:14px; font-weight:400; line-height:1.85; margin-top:6px }
+    ul { padding:0 0 var(--gap) 1.4em; font-size:14px }
     .example { margin-top:10px; font-size:14px }
     .inquiry { display:inline-block; font-size:14px; padding:8px 0 15px }
     li { padding:3px 0 }
-    .company-table { margin-top:24px }
+    #contact p + p { margin-top:var(--gap) }
     dl div { display:grid; grid-template-columns:7em 1fr; margin-bottom:5px }
     footer { margin:88px 0 40px; font-size:12px }
     .menu-toggle { display:none }
@@ -78,7 +83,7 @@
       .menu-ready nav a { display:block; font-size:14px; text-align:right }
       section { display:block }
       #philosophy { margin-top:38px }
-      h2 { margin-bottom:22px }
+      h2 { margin-bottom:var(--gap) }
       img { width:108px }
       dl div { grid-template-columns:6.5em 1fr }
     }
@@ -162,10 +167,10 @@
         <p>だからこそ、<br>人と向き合うことには、<br>とことん、ぜいたくでありたい。</p>
         <p>わざわざ会いに行く。<br>ついつい話し込む。<br>たまには、遠回りもいい。</p>
         <p>そんな時間を、<br>ごいっしょできたら、うれしいです。</p>
-        <h3 style="margin-top:36px">代表プロフィール</h3>
+        <h3>代表プロフィール</h3>
         <p>代表取締役　尾崎 太朗｜<span lang="en" style="font-family:Jost,sans-serif">Taro Ozaki</span></p>
-        <p>SAPに約20年間勤務。新規事業部長を経て、2026年、株式会社YUKURAを設立。</p>
-        <h3 style="margin-top:36px">会社概要</h3>
+        <p>SAPに約20年間勤務。新規事業部長を経て、<span class="phrase">2026年、株式会社YUKURAを設立。</span></p>
+        <h3>会社概要</h3>
         <dl class="company-table">
           <div><dt>会社名</dt><dd>株式会社YUKURA</dd></div>
           <div><dt>英文名</dt><dd>YUKURA Inc.</dd></div>
@@ -179,7 +184,7 @@
     <section id="contact" aria-labelledby="mail">
       <h2 id="mail">お問い合わせ</h2>
       <div>
-        <p>まだ、具体的に決まっていなくても。<br>人や組織、事業について、お気軽にご相談ください。</p>
+        <p>まだ、具体的に決まっていなくても。<br>人や組織、事業について、<span class="phrase">お気軽にご相談ください。</span></p>
         <p><a href="mailto:contact@yukura.co.jp">contact@yukura.co.jp</a></p>
       </div>
     </section>
