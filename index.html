@@ -23,7 +23,7 @@
     header, footer, summary { display:flex; align-items:center; justify-content:space-between }
     html { scroll-padding-top:76px }
     @media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth } }
-    header { position:sticky; top:0; z-index:1; background:white; font-size:13px;
+    header { position:sticky; top:0; z-index:1; background:white; font-size:14px;
       margin-top:calc(clamp(32px,6vw,72px) - 10px); padding:10px 0 }
     img { display:block; width:168px; height:auto }
     a { color:inherit; text-underline-offset:.4em; text-decoration-thickness:1px }
@@ -67,7 +67,7 @@
       nav { margin-top:6px; justify-content:space-between; gap:0 6px; font-size:clamp(12px,3.3vw,13px); letter-spacing:0 }
       html:has(.menu-ready) { scroll-padding-top:56px }
       header.menu-ready { display:flex; padding:6px 0 }
-      .menu-ready .menu-toggle { display:flex; align-items:center; gap:12px; min-height:44px; padding:0; border:0; background:none; color:inherit; font:400 12px Jost,Arial,sans-serif; letter-spacing:.2em; cursor:pointer }
+      .menu-ready .menu-toggle { display:flex; align-items:center; gap:12px; min-height:44px; padding:0; border:0; background:none; color:inherit; font:400 13px Jost,Arial,sans-serif; letter-spacing:.2em; cursor:pointer }
       .menu-toggle i { display:grid; gap:7px }
       .menu-toggle i::before, .menu-toggle i::after { content:""; width:25px; height:1px; background:currentColor }
       .menu-toggle[aria-expanded=true] i::before { transform:translateY(4px) rotate(45deg) }
@@ -78,7 +78,6 @@
       section { display:block }
       #philosophy { margin-top:38px }
       h2 { margin-bottom:22px }
-      h3,summary { font-size:15px }
       img { width:108px }
       dl div { grid-template-columns:6.5em 1fr }
     }
