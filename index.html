@@ -38,14 +38,16 @@
     main { --gap:clamp(20px,2vw,24px) }
     section { display:grid; grid-template-columns:25% 1fr; margin-top:calc(4 * var(--gap)); scroll-margin-top:var(--gap) }
     #philosophy { margin-top:clamp(64px,8vw,96px) }
-    h2 { font-size:14px; font-weight:500; letter-spacing:.09em }
-    h3,summary { font-weight:500; font-size:16px }
+    h2 { color:#2100AC; font-size:1em; font-weight:500; letter-spacing:.09em }
+    h3,summary { font-weight:500; font-size:calc(1em + 1px) }
     h3 { margin-bottom:var(--gap) }
     p + h3 { margin-top:calc(2 * var(--gap)) }
-    .message { text-wrap:balance }
-    #company .message span, #company h3:not(.message) { color:#2100AC }
-    .message span { display:block; font-size:14px; font-weight:400; margin-bottom:12px }
+    #philosophy h3, .message { font-size:19px; line-height:1.8; letter-spacing:.06em }
+    .message { word-break:keep-all; overflow-wrap:anywhere }
+    .message span { display:block; font-size:16px; line-height:2; letter-spacing:.035em; margin-bottom:12px }
+    summary small, main p { text-wrap:pretty }
     .phrase { display:inline-block; max-width:100% }
+    @media (max-width:350px) { #company p:has(.phrase) { font-size:13px; letter-spacing:0 } }
     p+p { margin-top:1em }
     @media (min-width:641px) { main p { line-height:2.1 } }
     .service-list { margin-top:var(--gap) }
@@ -86,6 +88,8 @@
       section { display:block }
       #philosophy { margin-top:38px }
       h2 { margin-bottom:var(--gap) }
+      #philosophy h3, .message { font-size:17px }
+      .message span { font-size:15px }
       img { width:108px }
       dl div { grid-template-columns:6.5em 1fr }
     }
