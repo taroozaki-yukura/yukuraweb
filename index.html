@@ -108,7 +108,64 @@
 @media(max-width:450px){#bio{font-size:15px}.roster strong button{letter-spacing:.01em}}
 .portrait img{width:100%;height:100%}
 .roster{isolation:isolate}
-  </style>
+  
+:root{--body:15px;--title:19px;--lead:2.1;--unit:clamp(20px,2vw,24px);--chapter:clamp(96px,9vw,120px);--sub:calc(var(--body) + 1px)}
+body{width:min(800px,86%);font-size:var(--body);line-height:var(--lead)}
+main{--gap:var(--unit)}
+section{grid-template-columns:24% minmax(0,1fr);margin-top:var(--chapter)}
+#philosophy{margin-top:clamp(72px,7vw,96px)}
+main p,summary small,main ul,#bio,.company-table{font-size:var(--body);line-height:var(--lead);letter-spacing:.035em}
+main p+p{margin-top:1.1em}
+main h2{font-size:var(--body);line-height:2;align-self:start}
+main h3,summary,.message span,#bio h4{font-size:var(--sub);line-height:2;letter-spacing:.035em}
+#philosophy h3,.message{font-size:var(--title);line-height:1.8;letter-spacing:.06em}
+.message span{margin-bottom:var(--unit)}
+.message{text-wrap:balance;word-break:normal}
+#philosophy h3,.message,main h3{margin-bottom:var(--unit)}
+.service-list{margin-top:var(--unit)}
+summary{display:block;position:relative;padding:var(--unit) 0}
+summary:after{position:absolute;right:0;top:var(--unit);line-height:2}
+summary small{margin-top:6px;text-wrap:balance}
+details[open] summary{padding-bottom:12px}
+main ul{padding-left:1.35em;padding-bottom:var(--unit)}
+li{padding:0;text-wrap:pretty}
+li+li{margin-top:4px}
+li::marker{font-size:.73em}
+#company p:has(.phrase){font-size:var(--body);letter-spacing:.035em}
+#company p:has([lang="en"]){margin-top:var(--unit)}
+#members{margin:calc(3 * var(--unit)) 0}
+#members h3{margin-bottom:calc(1.25 * var(--unit))}
+.roster{align-items:start}
+.roster figcaption{margin-top:14px}
+.roster strong{margin-top:2px}
+.roster strong button{font-size:var(--body)}
+#bio{margin-top:calc(1.5 * var(--unit));padding-top:var(--unit)}
+#bio h4{margin-bottom:8px}
+#bio button{top:calc(var(--unit) - 6px)}
+.company-table>div{margin:0}
+.company-table>div+div{margin-top:8px}
+#contact a{font-size:1.1em}
+.tagline{margin-top:var(--chapter)}
+footer{margin-top:calc(2 * var(--unit))}
+@media(max-width:940px) and (min-width:856px){.roster strong button{font-size:14px}}
+@media(max-width:855px){.roster{max-width:420px;margin-inline:auto}}
+@media(max-width:640px){
+ :root{--body:14px;--title:17px;--lead:2;--chapter:84px}
+ #philosophy{margin-top:42px}
+ main h2{margin-bottom:24px}
+ .message span{margin-bottom:14px}
+ #members{margin:56px 0}
+ .roster{row-gap:34px}
+ .roster figcaption{margin-top:12px}
+ .company-table>div{grid-template-columns:6.2em 1fr}
+}
+@media(max-width:355px){.company-table>div{grid-template-columns:5.5em 1fr}}
+#services p,summary small{text-wrap:balance}
+@media(min-width:351px) and (max-width:380px){summary small{letter-spacing:.015em}}
+@media(min-width:641px) and (max-width:900px){summary small{max-width:30em}}
+@media(max-width:640px){.roster strong button{font-size:14px}}
+@media(max-width:360px){summary small .phrase{display:inline}summary small{text-wrap:balance}}
+</style>
 </head>
 <body id="top">
   <header>
@@ -130,10 +187,10 @@
       <h2 id="business">サービス</h2>
       <div>
         <p>まずは、お話を聞くところから。</p>
-        <p>デザイン思考を軸に、経営と現場をつなぎ、人と組織の課題に合わせて、学びと共創の場をひとつずつデザインします。</p>
+        <p><span class="phrase">デザイン思考を軸に、</span><span class="phrase">経営と現場をつなぎ、</span><span class="phrase">人と組織の課題に合わせて、</span><span class="phrase">学びと共創の場を</span><span class="phrase">ひとつずつデザインします。</span></p>
         <div class="service-list">
           <details>
-            <summary><span>人材育成<small>自ら問いを立て、周囲を巻き込み、新しい価値を生み出す人材を育てます。</small></span></summary>
+            <summary><span>人材育成<small><span class="phrase">自ら問いを立て、周囲を巻き込み、</span><span class="phrase">新しい価値を生み出す人材を育てます。</span></small></span></summary>
             <ul>
               <li>年次や役割に合わせた体験型のデザイン思考研修</li>
               <li>研修と職場での実践を重ねる年間プログラム</li>
@@ -141,7 +198,7 @@
             </ul>
           </details>
           <details>
-            <summary><span>組織開発<small>経営と現場がともに未来を描き、部門を越えて挑戦が生まれる組織をつくります。</small></span></summary>
+            <summary><span>組織開発<small><span class="phrase">経営と現場がともに未来を描き、</span><span class="phrase">部門を越えて挑戦が生まれる組織をつくります。</span></small></span></summary>
             <ul>
               <li>互いの強みを知るチームビルディング</li>
               <li>部門を越えてビジョンを描くワークショップ</li>
@@ -149,7 +206,7 @@
             </ul>
           </details>
           <details>
-            <summary><span>新規事業開発<small>顧客の声を起点に、社内外の力を掛け合わせ、新たな事業の可能性をひらきます。</small></span></summary>
+            <summary><span>新規事業開発<small><span class="phrase">顧客の声を起点に、</span><span class="phrase">社内外の力を掛け合わせ、</span><span class="phrase">新たな事業の可能性をひらきます。</span></small></span></summary>
             <ul>
               <li>社内起業家の育成プログラム</li>
               <li>企業間共創ワークショップの設計・進行</li>
@@ -162,7 +219,7 @@
     <section id="company" aria-labelledby="profile">
       <h2 id="profile">私たちについて</h2>
       <div>
-        <h3 class="message"><span>代表メッセージ</span>人にしかできないことに、<wbr>夢中でいたい。</h3>
+        <h3 class="message"><span>代表メッセージ</span><span class="phrase" style="display:inline-block;font:inherit;letter-spacing:inherit;margin:0">人にしかできないことに、</span><wbr>夢中でいたい。</h3>
         <p>世の中が、どんどん便利になる。</p>
         <p>だからこそ、<br>人と向き合うことには、<br>とことん、ぜいたくでありたい。</p>
         <p>わざわざ会いに行く。<br>ついつい話し込む。<br>たまには、遠回りもいい。</p>
