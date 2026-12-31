@@ -66,25 +66,14 @@
     dl div { display:grid; grid-template-columns:7em 1fr; margin-bottom:5px }
     .tagline { margin-top:clamp(60px,7vw,80px); text-align:center; font:300 13px/2 Jost,"Helvetica Neue",Arial,sans-serif; letter-spacing:.07em }
     footer { margin:clamp(48px,6vw,64px) 0 40px; font-size:12px }
-    .menu-toggle { display:none }
     @media(max-width:640px){
       body { width:86%; font-size:14px }
       html { scroll-padding-top:84px }
       header { display:block; padding:12px 0 4px }
       header img { height:18px }
-      nav a { min-height:44px }
+      nav a { min-height:44px; display:flex; align-items:center; padding:0; letter-spacing:.03em }
       @media(max-width:350px){ nav a { letter-spacing:0 } }
       nav { margin-top:6px; justify-content:space-between; gap:0 6px; font-size:clamp(12px,3.3vw,13px); letter-spacing:0 }
-      html:has(.menu-ready) { scroll-padding-top:56px }
-      header.menu-ready { display:flex; padding:6px 0 }
-      .menu-ready .menu-toggle { display:flex; align-items:center; gap:12px; min-height:44px; padding:0; border:0; background:none; color:inherit; font:400 13px Jost,Arial,sans-serif; letter-spacing:.2em; cursor:pointer }
-      .menu-toggle i { display:grid; gap:7px }
-      .menu-toggle i::before, .menu-toggle i::after { content:""; width:25px; height:1px; background:currentColor }
-      .menu-toggle[aria-expanded=true] i::before { transform:translateY(4px) rotate(45deg) }
-      .menu-toggle[aria-expanded=true] i::after { transform:translateY(-4px) rotate(-45deg) }
-      .menu-ready nav { display:none; position:absolute; top:100%; left:0; right:0; background:white; margin:0; padding:4px 0 12px; max-height:calc(100dvh - 56px); overflow:auto; border-bottom:1px solid rgb(0 9 27 / 15%) }
-      .menu-toggle[aria-expanded=true] + nav { display:block }
-      .menu-ready nav a { display:block; font-size:14px; text-align:right }
       section { display:block }
       #philosophy { margin-top:38px }
       h2 { margin-bottom:var(--gap) }
@@ -124,29 +113,8 @@
 <body id="top">
   <header>
     <h1><a href="#top" aria-label="株式会社YUKURA トップへ" style="display:block"><img src="/yukuralogo_rgb.svg" alt="株式会社YUKURA" width="805" height="134"></a></h1>
-    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" lang="en">MENU<i aria-hidden="true"></i></button>
     <nav id="site-nav" aria-label="ページ内メニュー"><a lang="en" href="#philosophy">Philosophy</a><a lang="en" href="#services">Services</a><a lang="en" href="#company">Company</a><a lang="en" href="#contact">Contact</a></nav>
   </header>
-  <script>
-    (() => {
-      const header = document.querySelector('header');
-      const toggle = header.querySelector('button');
-      const open = () => toggle.getAttribute('aria-expanded') === 'true';
-      const close = () => toggle.setAttribute('aria-expanded', 'false');
-      toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', String(!open())));
-      document.addEventListener('click', e => {
-        if (open() && (!header.contains(e.target) || e.target.closest('a'))) close();
-      });
-      document.addEventListener('focusin', e => {
-        if (open() && !header.contains(e.target)) close();
-      });
-      document.addEventListener('keydown', e => {
-        if (open() && e.key === 'Escape') { close(); toggle.focus(); }
-      });
-      window.matchMedia('(max-width:640px)').addEventListener('change', close);
-      header.classList.add('menu-ready');
-    })();
-  </script>
   <main>
     <section id="philosophy" aria-labelledby="about">
       <h2 id="about">経営理念</h2>
